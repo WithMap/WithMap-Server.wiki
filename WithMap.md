@@ -234,7 +234,7 @@ Authorization : token
 ### 요청 헤더
 
 ```
-Content-Type: application/json
+Content-Type: multipart/form-data
 Authorization : token
 ```
 
@@ -255,7 +255,7 @@ Authorization : token
 ```
 
 
-[참고링크](https://github.com/parkdaye/boostcamp3_A/blob/develop/app/src/main/java/com/aone/menurandomchoice/repository/remote/APIInterface.java)
+- [요청 참고링크](https://github.com/parkdaye/boostcamp3_A/blob/develop/app/src/main/java/com/aone/menurandomchoice/repository/remote/APIInterface.java)
 
 
 
