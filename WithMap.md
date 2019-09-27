@@ -303,8 +303,23 @@ pin (key 는 "pin")
 
 files : multipart.body 타입의 이미지 배열
 
-detailContents
-```
+**DetailContent ex)
+type - 0, 1, 2, 3
+"comment" : "여기 너무 불편해요"
+type - 4
+"useableTime" : "오전 11시 ~ 오후 12시까지"
+"departmentNumber" : "010-1234-1231"
+type - 5
+"name" : "홍대밀방"
+"number" : "02)312-2323"
+"Classification" : 0
+"url" : "www.dsfdsf.com"
+"useableTime" : "오전 11시 ~ 오후 12시"
+"comment" : "여기 맛있어요"
+**Classification
+0 -> 식당
+1 -> 까페
+2 -> 기타
 
 
 - [요청 참고링크](https://github.com/parkdaye/boostcamp3_A/blob/develop/app/src/main/java/com/aone/menurandomchoice/repository/remote/APIInterface.java)
