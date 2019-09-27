@@ -335,7 +335,7 @@ type - 5
 0 -> 식당
 1 -> 까페
 2 -> 기타
-
+```
 
 - [요청 참고링크](https://github.com/parkdaye/boostcamp3_A/blob/develop/app/src/main/java/com/aone/menurandomchoice/repository/remote/APIInterface.java)
 : @multipart 보내는 부분 참고
@@ -349,9 +349,84 @@ type - 5
 ```
 {
 	"ErrorType" : "bad request",
+	"message" : "요청 쿼리가 유효하지 않습니다."
+}
+```
+
+# 401
+
+### 응답 형식
+
+```
+{
+	"ErrorType" : "unauthorized",
 	"message" : "토큰 형식이 유효하지 않습니다."
 }
 ```
 
+# 403
 
+### 응답 형식
+
+```
+{
+	"ErrorType" : "forbidden",
+	"message" : "해당 페이지에 접근 권한이 없습니다."
+}
+```
+
+# 404
+
+### 응답 형식
+
+```
+{
+	"ErrorType" : "not found",
+	"message" : "해당 페이지를 찾을 수 없습니다."
+}
+```
+
+# 409
+
+### 응답 형식
+
+```
+{
+	"ErrorType" : "conflict",
+	"message" : "이미 존재하는 데이터입니다."
+}
+```
+
+# 404
+
+### 응답 형식
+
+```
+{
+	"ErrorType" : "not found",
+	"message" : "해당 페이지를 찾을 수 없습니다."
+}
+```
+
+# 404
+
+### 응답 형식
+
+```
+{
+	"ErrorType" : "not found",
+	"message" : "해당 페이지를 찾을 수 없습니다."
+}
+```
+
+# 404
+
+### 응답 형식
+
+```
+{
+	"ErrorType" : "not found",
+	"message" : "해당 페이지를 찾을 수 없습니다."
+}
+```
 
