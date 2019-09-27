@@ -26,8 +26,6 @@
   - [핀 상세조회](https://github.com/WithMap/WithMap-Server/wiki/WithMap#%EC%83%81%EC%84%B8-%ED%95%80-%EC%A1%B0%ED%9A%8C)
   - [핀 작성하기](https://github.com/WithMap/WithMap-Server/wiki/WithMap#%ED%95%80-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
   - [핀 수정하기](https://github.com/WithMap/WithMap-Server/wiki/WithMap#%ED%95%80-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
-  - [핀 추천하기](https://github.com/WithMap/WithMap-Server/wiki/recommendpin)
-  - [핀 신고하기](https://github.com/WithMap/WithMap-Server/wiki/reportpin)
 
   
 
@@ -218,18 +216,18 @@ Authorization : token
 "crtDate":2019-09-21 16:06:00,
 "updDate":2019-09-24 18:57:39,
 "id":1,"userId":null,
-"unimprovedName":null,
-"improvedName":"세종문화회관 광화문아띠(지하1층) 남측",
-"type":4,
-"latitude":37.57261267,
-"longitude":126.9757016,
-"address":"종로구 세종로 81-4",
-"state":true,
-"likeCount":3
-},...
-]
+"unimpro### vedName":null,
+### "improvedName":"세종문화회관 광화문아띠(지하1층) 남측",
+### "type":4,
+### "latitude":37.57261267,
+### "longitude":126.9757016,
+### "address":"종로구 세종로 81-4",
+### "state":true,
+### "likeCount":3
+### },...
+### ]
 
-```
+### ```
 
 # 상세 핀 조회
 
@@ -352,8 +350,6 @@ type - 5 (restaurant)
 
 - [요청 참고링크](https://github.com/parkdaye/boostcamp3_A/blob/develop/app/src/main/java/com/aone/menurandomchoice/repository/remote/APIInterface.java)
 : @multipart 보내는 부분 참고
-
-
 
 # 400
 
