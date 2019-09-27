@@ -8,21 +8,24 @@
 
   - [로그인](https://github.com/WithMap/WithMap-Server/wiki/WithMap#%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
-  - [회원가입](https://github.com/WithMap/WithMap-Server/wiki/signup)
+  - [회원가입](https://github.com/WithMap/WithMap-Server/wiki/WithMap#%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+  
+  - [중복확인](https://github.com/WithMap/WithMap-Server/wiki/WithMap#%EC%A4%91%EB%B3%B5%ED%99%95%EC%9D%B8)
 
-  - [내 정보 조회](https://github.com/WithMap/WithMap-Server/wiki/myinfo)
+  - [내가 등록한 핀 조회](https://github.com/WithMap/WithMap-Server/wiki/WithMap#%EB%82%B4%EA%B0%80-%EB%93%B1%EB%A1%9D%ED%95%9C-%ED%95%80-%EC%A1%B0%ED%9A%8C)
 
-  - [내가 등록한 핀 조회](https://github.com/WithMap/WithMap-Server/wiki/mypins)
+  - [내 정보 조회](https://github.com/WithMap/WithMap-Server/wiki/WithMap#%EB%82%B4-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+
+
 
     
 
 - 핀 API
 
-  - [주위 모든 핀 조회](https://github.com/WithMap/WithMap-Server/wiki/pins)
-  - [핀 상세조회](https://github.com/WithMap/WithMap-Server/wiki/selectpin)
-  - [핀 작성하기](https://github.com/WithMap/WithMap-Server/wiki/writepin)
-  - [핀 수정하기](https://github.com/WithMap/WithMap-Server/wiki/updatepin)
-  - [핀 삭제하기](https://github.com/WithMap/WithMap-Server/wiki/deletepin)
+  - [주위 모든 핀 조회](https://github.com/WithMap/WithMap-Server/wiki/WithMap#%EC%A3%BC%EC%9C%84-%EB%AA%A8%EB%93%A0-%ED%95%80-%EC%A1%B0%ED%9A%8C)
+  - [핀 상세조회](https://github.com/WithMap/WithMap-Server/wiki/WithMap#%EC%83%81%EC%84%B8-%ED%95%80-%EC%A1%B0%ED%9A%8C)
+  - [핀 작성하기](https://github.com/WithMap/WithMap-Server/wiki/WithMap#%ED%95%80-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
+  - [핀 수정하기](https://github.com/WithMap/WithMap-Server/wiki/WithMap#%ED%95%80-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
   - [핀 추천하기](https://github.com/WithMap/WithMap-Server/wiki/recommendpin)
   - [핀 신고하기](https://github.com/WithMap/WithMap-Server/wiki/reportpin)
 
@@ -30,15 +33,15 @@
 
 - ErrorType
 
-  - [400](https://github.com/WithMap/WithMap-Server/wiki/400)
+  - [400](https://github.com/WithMap/WithMap-Server/wiki/WithMap#400)
 
-  - [401](https://github.com/WithMap/WithMap-Server/wiki/401)
+  - [401](https://github.com/WithMap/WithMap-Server/wiki/WithMap#401)
 
-  - [403](https://github.com/WithMap/WithMap-Server/wiki/403)
+  - [403](https://github.com/WithMap/WithMap-Server/wiki/WithMap#403)
 
-  - [404](https://github.com/WithMap/WithMap-Server/wiki/404)
+  - [404](https://github.com/WithMap/WithMap-Server/wiki/WithMap#404)
 
-  - [409](https://github.com/WithMap/WithMap-Server/wiki/409)
+  - [409](https://github.com/WithMap/WithMap-Server/wiki/WithMap#409)
 
     
 
