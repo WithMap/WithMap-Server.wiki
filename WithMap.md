@@ -161,6 +161,14 @@ Authorization : token
       "likeCount":1
     }
 ]
+
+** type
+0 : OBSTACLE;
+1 : CURB;
+2 : DIRTROAD;
+3 : NARROWROAD;
+4 : RESTROOM;
+5 : RESTAURANT;
 ```
 
 
@@ -202,7 +210,21 @@ Authorization : token
 
 ### 응답 바디
 ```
-[{"crtDate":2019-09-21 16:06:00,"updDate":2019-09-24 18:57:39,"id":1,"userId":null,"unimprovedName":null,"improvedName":"세종문화회관 광화문아띠(지하1층) 남측","type":4,"latitude":37.57261267,"longitude":126.9757016,"address":"종로구 세종로 81-4","state":true,"likeCount":3},{"crtDate":2019-09-21 16:06:00,"updDate":2019-09-26 09:42:39,"id":2,"userId":null,"unimprovedName":null,"improvedName":"세종문화회관 충무공이야기(지하2층)","type":4,"latitude":37.57261267,"longitude":126.9757016,"address":"종로구 세종로 81-4","state":true,"likeCount":1},{"crtDate":2019-09-21 16:06:00,"updDate":2019-09-26 09:43:20,"id":3,"userId":null,"unimprovedName":null,"improvedName":"세종문화회관 예술동가동 예인홀 로비(1층)","type":4,"latitude":37.57261267,"longitude":126.9757016,"address":"종로구 세종로 81-4","state":true,"likeCount":1},{"crtDate":2019-09-21 16:06:00,"updDate":2019-09-21 16:06:00,"id":2239,"userId":null,"unimprovedName":null,"improvedName":"세종문화회관 사무동 1층2층 로비","type":4,"latitude":37.57261267,"longitude":126.9757016,"address":"종로구 세종로 81-4","state":true,"likeCount":0},{"crtDate":2019-09-21 16:06:00,"updDate":2019-09-21 16:06:00,"id":2240,"userId":null,"unimprovedName":null,"improvedName":"세종문화회관 광화문아띠(지하1층) 북측","type":4,"latitude":37.57261267,"longitude":126.9757016,"address":"종로구 세종로 81-4","state":true,"likeCount":0},{"crtDate":2019-09-21 16:06:00,"updDate":2019-09-21 16:06:00,"id":4579,"userId":null,"unimprovedName":null,"improvedName":"세종문화회관 광화문아띠(지하1층) 남측","type":4,"latitude":37.57261267,"longitude":126.9757016,"address":"종로구 세종로 81-4","state":true,"likeCount":0},{"crtDate":2019-09-21 16:06:00,"updDate":2019-09-21 16:06:00,"id":4580,"userId":null,"unimprovedName":null,"improvedName":"세종문화회관 광화문아띠(지하1층) 남측","type":4,"latitude":37.57261267,"longitude":126.9757016,"address":"종로구 세종로 81-4","state":true,"likeCount":0}]
+[
+{
+"crtDate":2019-09-21 16:06:00,
+"updDate":2019-09-24 18:57:39,
+"id":1,"userId":null,
+"unimprovedName":null,
+"improvedName":"세종문화회관 광화문아띠(지하1층) 남측",
+"type":4,
+"latitude":37.57261267,
+"longitude":126.9757016,
+"address":"종로구 세종로 81-4",
+"state":true,
+"likeCount":3
+},...
+]
 
 ```
 
