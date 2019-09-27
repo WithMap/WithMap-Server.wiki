@@ -44,7 +44,7 @@
 
 - 비고
 
-  -Status 200, 204일 경우 응답 바디 없음
+  -Status 200, 204일 경우 응답 바디 없을 수도 있음
 
   -Status에 따라 errorType이 바뀜
 
@@ -101,6 +101,8 @@ Content-Type: application/json
 }
 
 ** 비밀번호는 꼭 8자리 이상
+** gender : f/m
+** disable : y/n
 ```
 
 ### 
@@ -109,7 +111,29 @@ Content-Type: application/json
 
 
 
-# 내가 정보 조회, 내가 등록한 핀 조회
+# 중복확인
+
+### 요청 헤더
+
+```
+Content-Type: application/json
+```
+
+### 요청 url
+
+```
+/withmap/users/{content}/check
+
+** content는 "email" 또는 "name" 
+ex) /withmap/users/email/check?query=daye@ds.com
+ex) /withmap/users/name/check?query=name
+```
+
+### 
+
+
+
+# 내가 등록한 핀 조회
 
 ### 요청 헤더
 
@@ -118,7 +142,50 @@ Content-Type: application/json
 Authorization : token
 ```
 
+### 응답 바디
 
+```
+[
+   {
+      "crtDate":2019-09-26 18:07:32,
+      "updDate":2019-09-26 18:43:06,
+      "id":4643,
+      "userId":1,
+      "unimprovedName":"dfssd",
+      "improvedName":"iname",
+      "type":1,
+      "latitude":0.0,
+      "longitude":0.0,
+      "address":"address",
+      "state":true,
+      "likeCount":1
+    }
+]
+```
+
+
+# 내 정보 조회
+
+### 요청 헤더
+
+```
+Content-Type: application/json
+Authorization : token
+```
+
+### 응답 바디
+
+```
+{
+  "id": 1,
+  "name": "최선재",
+  "email": "homeskin@naver.com",
+  "gender": "m",
+  "year": 1996,
+  "disable": "n",
+  "point": 5000
+}
+```
 
 
 
@@ -133,10 +200,11 @@ Content-Type: application/json
 Authorization : token
 ```
 
+### 응답 바디
+```
+[{"crtDate":2019-09-21 16:06:00,"updDate":2019-09-24 18:57:39,"id":1,"userId":null,"unimprovedName":null,"improvedName":"세종문화회관 광화문아띠(지하1층) 남측","type":4,"latitude":37.57261267,"longitude":126.9757016,"address":"종로구 세종로 81-4","state":true,"likeCount":3},{"crtDate":2019-09-21 16:06:00,"updDate":2019-09-26 09:42:39,"id":2,"userId":null,"unimprovedName":null,"improvedName":"세종문화회관 충무공이야기(지하2층)","type":4,"latitude":37.57261267,"longitude":126.9757016,"address":"종로구 세종로 81-4","state":true,"likeCount":1},{"crtDate":2019-09-21 16:06:00,"updDate":2019-09-26 09:43:20,"id":3,"userId":null,"unimprovedName":null,"improvedName":"세종문화회관 예술동가동 예인홀 로비(1층)","type":4,"latitude":37.57261267,"longitude":126.9757016,"address":"종로구 세종로 81-4","state":true,"likeCount":1},{"crtDate":2019-09-21 16:06:00,"updDate":2019-09-21 16:06:00,"id":2239,"userId":null,"unimprovedName":null,"improvedName":"세종문화회관 사무동 1층2층 로비","type":4,"latitude":37.57261267,"longitude":126.9757016,"address":"종로구 세종로 81-4","state":true,"likeCount":0},{"crtDate":2019-09-21 16:06:00,"updDate":2019-09-21 16:06:00,"id":2240,"userId":null,"unimprovedName":null,"improvedName":"세종문화회관 광화문아띠(지하1층) 북측","type":4,"latitude":37.57261267,"longitude":126.9757016,"address":"종로구 세종로 81-4","state":true,"likeCount":0},{"crtDate":2019-09-21 16:06:00,"updDate":2019-09-21 16:06:00,"id":4579,"userId":null,"unimprovedName":null,"improvedName":"세종문화회관 광화문아띠(지하1층) 남측","type":4,"latitude":37.57261267,"longitude":126.9757016,"address":"종로구 세종로 81-4","state":true,"likeCount":0},{"crtDate":2019-09-21 16:06:00,"updDate":2019-09-21 16:06:00,"id":4580,"userId":null,"unimprovedName":null,"improvedName":"세종문화회관 광화문아띠(지하1층) 남측","type":4,"latitude":37.57261267,"longitude":126.9757016,"address":"종로구 세종로 81-4","state":true,"likeCount":0}]
 
-
-
-
+```
 
 
 # 핀 작성하기
