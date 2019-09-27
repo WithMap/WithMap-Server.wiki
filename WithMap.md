@@ -6,7 +6,7 @@
 
 - 회원 API
 
-  - [로그인](https://github.com/WithMap/WithMap-Server/wiki/login)
+  - [로그인](https://github.com/WithMap/WithMap-Server/wiki/WithMap#%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
   - [회원가입](https://github.com/WithMap/WithMap-Server/wiki/signup)
 
