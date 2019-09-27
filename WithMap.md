@@ -228,6 +228,52 @@ Authorization : token
 
 ```
 
+# 상세 핀 조회
+
+### 요청 헤더
+
+```
+Content-Type: application/json
+Authorization : token
+
+### 응답 바디
+```
+{
+"pin": {
+       "crtDate":2019-09-26 18:07:32,
+       "updDate":2019-09-26 18:43:06,
+       "id":4643,
+       "userId":1,
+       "unimprovedName":"dfssd",
+       "improvedName":"iname",
+       "type":4,
+       "latitude":0.0,
+       "longitude":0.0,
+       "address":"address",
+       "state":true,
+       "likeCount":1
+       },
+"pinImages": [
+             {
+               "crtDate":2019-09-26 18:07:35,
+               "updDate":2019-09-26 18:07:35,
+               "imagePath":"https://storage.cloud.google.com/withmap-253307.appspot.com/-2019-09-26-          
+                           180732894.jpg",
+               "state":false
+             },
+              ...],
+"mine":true,
+"recommended":true,
+"detailContents":{
+                  "id":1,
+                  "useableTime":"정시(09:00 ~ 22:30)",
+                  "departmentNumber":"02-399-1553"
+                 }
+}
+
+** mine : 자신이 쓴 글일땐 true
+** recommended : 이미 추천할 글일땐 true
+```
 
 # 핀 작성하기
 
@@ -241,6 +287,7 @@ Authorization : token
 ### 요청 바디
 
 ```
+pin (key 는 "pin")
 {
   "address": "address",
   "improvedName": "iname",
@@ -252,11 +299,15 @@ Authorization : token
   "unimprovedName": "uiname",
   "userId": 1
 }
+
+files : multipart.body 타입의 이미지 배열
+
+detailContents
 ```
 
 
 - [요청 참고링크](https://github.com/parkdaye/boostcamp3_A/blob/develop/app/src/main/java/com/aone/menurandomchoice/repository/remote/APIInterface.java)
-
+: @multipart 보내는 부분 참고
 
 
 
