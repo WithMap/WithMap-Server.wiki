@@ -255,7 +255,7 @@ Authorization : token
 ```
 
 
-
+[참고링크](https://github.com/parkdaye/boostcamp3_A/blob/develop/app/src/main/java/com/aone/menurandomchoice/repository/remote/APIInterface.java)
 
 
 
