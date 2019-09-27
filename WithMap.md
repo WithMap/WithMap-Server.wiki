@@ -235,6 +235,7 @@ Authorization : token
 ```
 Content-Type: application/json
 Authorization : token
+```
 
 ### 응답 바디
 ```
