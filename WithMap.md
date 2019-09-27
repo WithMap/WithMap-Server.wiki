@@ -226,8 +226,7 @@ Authorization : token
 ### "likeCount":3
 ### },...
 ### ]
-
-### ```
+```
 
 # 상세 핀 조회
 
