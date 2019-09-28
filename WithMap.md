@@ -164,12 +164,12 @@ Authorization : token
 ]
 
 ** type
-0 : OBSTACLE;
-1 : CURB;
-2 : DIRTROAD;
-3 : NARROWROAD;
-4 : RESTROOM;
-5 : RESTAURANT;
+1 : OBSTACLE
+2 : CURB
+3 : DIRTROAD
+4 : NARROWROAD
+5 : RESTROOM
+6 : RESTAURANT
 ```
 
 
