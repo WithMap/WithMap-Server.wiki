@@ -159,7 +159,8 @@ Authorization : token
       "longitude":0.0,
       "address":"address",
       "state":true,
-      "likeCount":1
+      "likeCount":1,
+      "comment":"맛있어요"
     }
 ]
 
@@ -223,7 +224,8 @@ Authorization : token
 ### "longitude":126.9757016,
 ### "address":"종로구 세종로 81-4",
 ### "state":true,
-### "likeCount":3
+### "likeCount":3,
+### "comment":"맛있어요"
 ### },...
 ### ]
 ```
@@ -252,7 +254,8 @@ Authorization : token
        "longitude":0.0,
        "address":"address",
        "state":true,
-       "likeCount":1
+       "likeCount":1,
+       "comment":"맛있어요"
        },
 "pinImages": [
              {
@@ -266,10 +269,6 @@ Authorization : token
 "mine":true,
 "recommended":true,
 "detailContents":
-                { // type 0,1,2,3
-                 "id" : 1,
-                 "comment" : "길이 불편해요"
-                }
                  { // type 4
                   "id":1,
                   "useableTime":"정시(09:00 ~ 22:30)",
@@ -281,7 +280,6 @@ Authorization : token
                  "classification" : 0,
                  "site" : "www.~~~.com",
                  "useableTime" : "24시",
-                 "comment" : "여기 맛집이네요"
                 }
 
 }
@@ -312,6 +310,7 @@ pin (key 는 "pin")
   "state": false,
   "type": 1,
   "likeCount" : 0,
+  "comment" : "불편해요",
   "unimprovedName": "uiname",
   "userId": 1
 }
@@ -319,12 +318,6 @@ pin (key 는 "pin")
 files : multipart.body 타입의 이미지 배열
 
 **DetailContent
-
-type - 0, 1, 2, 3 (road)
-{
-   "comment" : "여기 너무 불편해요"
-}
-
 type - 4 (restroom)
 {
    "useableTime" : "오전 11시 ~ 오후 12시까지"
@@ -333,12 +326,10 @@ type - 4 (restroom)
 
 type - 5 (restaurant)
 {
-   "name" : "홍대밀방"
    "number" : "02)312-2323"
    "Classification" : 0
    "url" : "www.dsfdsf.com"
    "useableTime" : "오전 11시 ~ 오후 12시"
-   "comment" : "여기 맛있어요"
 }
 
 ** type5(식당)의 Classification
